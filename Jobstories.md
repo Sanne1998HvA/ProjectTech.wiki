@@ -15,3 +15,11 @@ wil beginnen met sporten maar niet weet waar ik moet beginnen
 op een platform iemand kunnen vinden die mij omweg kan helpen & waarmee ik samen kan sporten 
 #### zodat 
 de drempel niet zo hoog is om te beginnen met sporten.
+
+## Jobstory 3
+#### Wanneer ik
+graag competitie heb bij het sporten om bijv. mee te sparren
+#### wil ik
+iemand kunnen matchen op basis van niveau, soort sport en locatie
+#### zodat 
+gemakkelijk een nieuw sport maatje heb gevonden die mij uitdaagt.
