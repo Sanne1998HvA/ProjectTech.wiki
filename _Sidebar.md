@@ -3,3 +3,5 @@
 ### Concept
 
 [Inleiding](https://github.com/Sanne1998HvA/ProjectTech/wiki/Welkom-in-mijn-wiki-voor-Blok-Tech!)
+[Mijn concept](https://github.com/Sanne1998HvA/ProjectTech/wiki/Mijn-idee-voor-de-webapplicatie)
+
