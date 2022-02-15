@@ -27,3 +27,17 @@
 [Deployment]()
 
 
+### Server-side
+
+[Templating engine]()
+<br>
+[Database Structure]()
+
+### Client-side
+
+[JavaScript Concepts]()
+<br>
+[Component]()
+
+
+
