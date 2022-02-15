@@ -51,15 +51,18 @@ ______________________________
 
 ### Project Tech
 
-[Version control]()
+[Week 1]()
 <br>
+[Week 2]()
 
-### Frontend
+### Frontend Development
 
-[Version control]()
+[Week 1]()
 <br>
+[Week 2]()
 
-### Backend
+### Backend Development
 
-[Version control]()
+[Week 1]()
 <br>
+[Week 2]()
