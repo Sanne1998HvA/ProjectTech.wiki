@@ -1,0 +1,2 @@
+Voor de volgende stap in ons proces is het de bedoeling dat we een Template Engine kiezen om mee aan de slag te gaan.
+Hiervoor doen we eerst enig onderzoek om te bedenken welke en waarom we deze willen gebruiken.
