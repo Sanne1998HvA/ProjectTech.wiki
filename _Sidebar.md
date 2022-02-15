@@ -49,4 +49,17 @@
 
 ______________________________
 
+### Project Tech
 
+[Version control]()
+<br>
+
+### Frontend
+
+[Version control]()
+<br>
+
+### Backend
+
+[Version control]()
+<br>
