@@ -9,5 +9,21 @@
 [Jobstories](https://github.com/Sanne1998HvA/ProjectTech/wiki/Jobstories)
 <br>
 [Requirements]()
+<br>
+[Design & Styling]()
+
+### Configuration
+
+[Version control]()
+<br>
+[Text Editor]()
+<br>
+[Command Line]()
+<br>
+[Coding Standards]()
+<br>
+[Linters]()
+<br>
+[Deployment]()
 
 
