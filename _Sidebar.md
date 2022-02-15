@@ -8,6 +8,6 @@
 <br>
 [Jobstories](https://github.com/Sanne1998HvA/ProjectTech/wiki/Jobstories)
 <br>
-[Requirements](https://github.com/Sanne1998HvA/ProjectTech/wiki/Jobstories)
+[Requirements]()
 
 
