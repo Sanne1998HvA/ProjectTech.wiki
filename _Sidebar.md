@@ -60,6 +60,7 @@ ______________________________
 [Week 1]()
 <br>
 [Week 2]()
+<br>
 [Research Progressive Enhancement]()
 
 ### Backend Development
