@@ -62,6 +62,8 @@ ______________________________
 [Week 2]()
 <br>
 [Research Progressive Enhancement]()
+<br>
+[MDN Events]()
 
 ### Backend Development
 
