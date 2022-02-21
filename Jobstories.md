@@ -30,3 +30,7 @@ Voor mijn applicatie heb ik enkele jobstorsies geschreven om functies aan te kop
 **wil ik** deze makkelijk kunnen delen zodat anderen deze routine ook kunnen gebruiken <br>
 **zodat** ik mensen kan helpen met een nieuwe routine en feedback kan ontvangen op mijn oefeningen.
 
+### Jobstory 7
+**Wanneer ik** een match zoek voor een nieuw sportmaatje <br>
+**wil ik** makkelijk een account aan kunnen maken met de info die ik belangrijk vind bij een sportmaatje <br> 
+**zodat** zodat ze op de vlakken die ik belangrijk vind matchen met mij
