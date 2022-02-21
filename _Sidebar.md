@@ -8,7 +8,7 @@
 <br>
 [Jobstories](https://github.com/Sanne1998HvA/ProjectTech/wiki/Jobstories)
 <br>
-[Requirements]()
+[Requirements](https://github.com/Sanne1998HvA/ProjectTech/wiki/Requirements)
 <br>
 [Design & Styling]()
 
