@@ -54,6 +54,8 @@ ______________________________
 [Week 1]()
 <br>
 [Week 2]()
+<br>
+[Linters & code editor personalisatie]()
 
 ### Frontend Development
 
