@@ -3,9 +3,9 @@ Dit ga ik op basis van MoSCoW doen.
 
 ### Must have<br>
 #### In mijn matching app moet je... <br>
-een account aan kunnen maken. <br>
-informatie in je account toe kunnen. <br>
-gemakkelijk in kunnen loggen
+> een account aan kunnen maken. <br>
+> informatie in je account toe kunnen. <br>
+> gemakkelijk in kunnen loggen
  
 
 #### Should have<br>
