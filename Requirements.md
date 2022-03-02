@@ -1,8 +1,8 @@
 Voor het bepalen van de richting van mijn product is het belangrijk om te bepalen welke functionaliteiten er belangrijk zijn.
 Dit ga ik op basis van MoSCoW doen.
 
-#### Must have<br>
-In mijn matching app moet er...
+### Must have<br>
+#### In mijn matching app moet er... <br>
 je een account aan kunnen maken.
 een inlog functie zijn.
  
