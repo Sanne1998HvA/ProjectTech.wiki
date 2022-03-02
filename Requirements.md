@@ -2,9 +2,10 @@ Voor het bepalen van de richting van mijn product is het belangrijk om te bepale
 Dit ga ik op basis van MoSCoW doen.
 
 ### Must have<br>
-#### In mijn matching app moet er... <br>
-je een account aan kunnen maken.
-een inlog functie zijn.
+#### In mijn matching app moet je... <br>
+een account aan kunnen maken. <br>
+informatie in je account toe kunnen. <br>
+gemakkelijk in kunnen loggen
  
 
 #### Should have<br>
