@@ -10,19 +10,19 @@
 <br>
 [Requirements](https://github.com/Sanne1998HvA/ProjectTech/wiki/Requirements)
 <br>
-[Design & Styling]()
+[Design & Styling](https://github.com/Sanne1998HvA/ProjectTech/wiki/Design-&-Styling)
 
 ### Configuration
 
 [Version control]()
 <br>
-[Text Editor]()
+[Text Editor](https://github.com/Sanne1998HvA/ProjectTech/wiki/Text-editor)
 <br>
-[Command Line]()
+[Command Line](https://github.com/Sanne1998HvA/ProjectTech/wiki/Command-line)
 <br>
-[Coding Standards]()
+[Coding Standards](https://github.com/Sanne1998HvA/ProjectTech/wiki/Coding-Standards)
 <br>
-[Linters]()
+[Linters](https://github.com/Sanne1998HvA/ProjectTech/wiki/Linters)
 <br>
 [Deployment]()
 
