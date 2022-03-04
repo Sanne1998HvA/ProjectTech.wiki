@@ -1,9 +1,14 @@
-Voor mijn applicatie heb ik enkele jobstorsies geschreven om functies aan te koppelen.
+## Welke jobstories zijn er en welke kies ik..?
+
+> Voor mijn applicatie heb is de opdracht om enkele jobstorsies op te schrijven. Jobstories zijn om te bepalen wat ik wil bereiken met mijn applicatie. Op basis van deze jobstosies kan ik functies gaan kiezen om deze doelen waar te maken voor de gebruiker. 
 
 ### Jobstory 1
-**Wanneer ik** wil sporten maar niet alleen wil gaan <br>
-**wil ik** op basis van soort sport & locatie een sportmaatje kunnen matchen <br>
-**zodat ik** kan sporten met diegene.
+> **Wanneer ik..**
+<br> wil sporten maar niet alleen wil gaan <br>
+> **wil ik..** 
+<br>op basis van soort sport & locatie een sportmaatje kunnen matchen <br>
+> **zodat ik..** 
+<br>kan sporten met diegene.
 
 ### Jobstory 2
 **Wanneer ik** wil beginnen met sporten maar niet weet waar ik moet beginnen <br>
