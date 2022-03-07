@@ -56,6 +56,7 @@ ______________________________
 [Week 2]()
 <br>
 [Linters & code editor personalisatie]()
+[Deployment diensten heroku]()
 
 ### Frontend Development
 
