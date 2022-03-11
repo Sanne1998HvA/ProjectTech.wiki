@@ -6,4 +6,5 @@ De extensies die ik bijvoorbeeld heb toegevoegd aan mijn editor zijn
 * ESLint
 * Prettier - Code formatter
 * Rainbow Brackets.<br>
+
 Deze extensies zorgen ervoor dat ik fijner, makkelijker en sneller werk.
