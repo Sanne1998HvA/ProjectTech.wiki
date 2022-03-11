@@ -12,7 +12,7 @@
 
 ### Should have<br>
 ##### In mijn matching app zou het fijn zijn als je... <br>
-* informatie in je account toe kunnen voegen.<br>
+* informatie en voorkeuren in je account toe kunnen voegen.<br>
 
 ### Could have<br>
 ##### In mijn matching app zou het kunnen dat je... <br>
