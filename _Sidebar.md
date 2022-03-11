@@ -24,7 +24,7 @@
 <br>
 [Linters](https://github.com/Sanne1998HvA/ProjectTech/wiki/Linters)
 <br>
-[Deployment]()
+[Deployment](https://github.com/Sanne1998HvA/ProjectTech/wiki/Deployment)
 
 
 ### Server-side
@@ -56,7 +56,7 @@ ______________________________
 [Week 2]()
 <br>
 [Linters & code editor personalisatie]()
-[Deployment diensten heroku]()
+[Deployment diensten heroku](https://github.com/Sanne1998HvA/ProjectTech/wiki/Deployment)
 
 ### Frontend Development
 
