@@ -6,20 +6,22 @@
 
 ### Must have<br>
 ##### In mijn matching app moet je... <br>
-* een account aan kunnen maken. <br>
-* informatie in je account toe kunnen voegen. <br>
+* een account aan kunnen maken. <br> 
 * gemakkelijk in kunnen loggen.
  
 
 ### Should have<br>
 ##### In mijn matching app zou het fijn zijn als je... <br>
-* naderhand nog je info kunnen wijzigen. <br>
+* informatie in je account toe kunnen voegen.<br>
 
 ### Could have<br>
 ##### In mijn matching app zou het kunnen dat je... <br>
+* naderhand ook nog je info kunnen wijzigen of toevoegen in een profiel. <br>
 
 
 ### Would have<br>
 ##### In mijn matching app zou voor de toekomst ... <br>
+* voorkeuren en info kunnen lezen van anderen. <br>
+
 
 
