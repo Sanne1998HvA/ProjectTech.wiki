@@ -1,6 +1,8 @@
-## Welke jobstories zijn er en welke kies ik..?
+## Welke jobstories zijn er en welke kies ik?
 
-> Voor mijn applicatie heb is de opdracht om enkele jobstorsies op te schrijven. Jobstories zijn om te bepalen wat ik wil bereiken met mijn applicatie. Op basis van deze jobstosies kan ik functies gaan kiezen om deze doelen waar te maken voor de gebruiker. 
+Voor mijn applicatie is de opdracht om enkele jobstorsies op te schrijven.<br> 
+Jobstories zijn om te bepalen wat ik wil bereiken met mijn applicatie en om te bepalen welke functie ik uit wil werken.<br>
+Op basis van deze jobstosies kan ik functies gaan kiezen om deze doelen waar te maken voor de gebruiker. 
 
 ### Jobstory 1
 > **Wanneer ik..**
@@ -57,3 +59,4 @@
 <br>makkelijk een account aan kunnen maken met de info die ik belangrijk vind bij een sportmaatje <br> 
 > **zodat ik..** 
 <br>zodat ze op de vlakken die ik belangrijk vind matchen met mij.
+
