@@ -14,19 +14,11 @@ Op basis van deze jobstosies kan ik functies gaan kiezen om deze doelen waar te 
 
 ### Jobstory 2
 > **Wanneer ik..**
-<br> wil beginnen met sporten maar niet weet waar ik moet beginnen <br>
+<br> vragen heb omtrent sporten, voeding en lifestyle maar niet weet waar ik moet beginnen <br>
 > **wil ik..** 
-<br>op een platform iemand kunnen vinden die mij opweg kan helpen<br>
+<br>op een platform iemand kunnen vinden die mij opweg kan helpen en lezen hoe anderen dit doen<br>
 > **zodat ik..** 
 <br>mij zelfverzekerd voel en weet wat ik aan het doen ben.
-
-### Jobstory 3
-> **Wanneer ik..**
-<br> vragen heb omtrent voeding en lifestyle<br>
-> **wil ik..** 
-<br>kunnen lezen hoe anderen hiermee omgaan <br>
-> **zodat ik..** 
-<br>gemakkelijk ik hier inspiratie uit kan halen voor mezelf.
 
 ### Jobstory 4
 > **Wanneer ik..**
@@ -36,5 +28,13 @@ Op basis van deze jobstosies kan ik functies gaan kiezen om deze doelen waar te 
 > **zodat ik..** 
 <br>ik mensen kan helpen met een nieuwe routine en feedback kan ontvangen op mijn oefeningen.
 
+Jobstory 5
+
+Wanneer ik.. 
+een match zoek voor een nieuw sportmaatje 
+wil ik.. 
+makkelijk een account aan kunnen maken met de info die ik belangrijk vind bij een sportmaatje 
+zodat ik.. 
+zodat ze op de vlakken die ik belangrijk vind matchen met mij.
 
 
