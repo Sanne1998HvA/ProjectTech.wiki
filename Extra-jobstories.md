@@ -21,3 +21,11 @@
 <br>filteren op mensen die hulp willen bij het starten van een nieuwe sport routine <br>
 > **zodat ik..** 
 <br>ik diegene kan helpen zoals iemand mij ooit heeft geholpen.
+
+### Jobstory 3
+> **Wanneer ik..**
+<br> vragen heb omtrent voeding en lifestyle<br>
+> **wil ik..** 
+<br>kunnen lezen hoe anderen hiermee omgaan <br>
+> **zodat ik..** 
+<br>gemakkelijk ik hier inspiratie uit kan halen voor mezelf.
