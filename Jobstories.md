@@ -36,13 +36,13 @@ Op basis van deze jobstosies kan ik functies gaan kiezen om deze doelen waar te 
 > **zodat ik..** 
 <br>makkelijk een account kan maken en mij in kan loggen.
 
-Jobstory 5
+### Jobstory 5
 
-Wanneer ik.. 
-een match zoek voor een nieuw sportmaatje 
-wil ik.. 
-makkelijk een account aan kunnen maken met de info die ik belangrijk vind bij een sportmaatje 
-zodat ik.. 
-zodat ze op de vlakken die ik belangrijk vind matchen met mij.
+> **Wanneer ik..**
+<br>een match zoek voor een nieuw sportmaatje <br> 
+> **wil ik..**
+<br>makkelijk een account aan kunnen maken met de info die ik belangrijk vind bij een sportmaatje <br>
+> **zodat ik..**
+<br>zodat ze op de vlakken die ik belangrijk vind matchen met mij.
 
 
