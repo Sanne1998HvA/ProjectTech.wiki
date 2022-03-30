@@ -28,7 +28,15 @@ Op basis van deze jobstosies kan ik functies gaan kiezen om deze doelen waar te 
 > **zodat ik..** 
 <br>gemakkelijk ik hier inspiratie uit kan halen voor mezelf.
 
-### Jobstory 3
+### Jobstory 4
+> **Wanneer ik..**
+<br>een match zoek voor een nieuw sportmaatje <br> 
+> **wil ik..**
+<br>makkelijk een account aan kunnen maken met de info die ik belangrijk vind bij een sportmaatje <br>
+> **zodat ik..**
+<br>zodat ze op de vlakken die ik belangrijk vind matchen met mij.
+
+### Jobstory 5
 > **Wanneer ik..**
 <br>mij wil registreren of inloggen op het platform <br>
 > **wil ik..** 
@@ -36,13 +44,14 @@ Op basis van deze jobstosies kan ik functies gaan kiezen om deze doelen waar te 
 > **zodat ik..** 
 <br>makkelijk een account kan maken en mij in kan loggen.
 
-### Jobstory 5
 
-> **Wanneer ik..**
-<br>een match zoek voor een nieuw sportmaatje <br> 
-> **wil ik..**
-<br>makkelijk een account aan kunnen maken met de info die ik belangrijk vind bij een sportmaatje <br>
-> **zodat ik..**
-<br>zodat ze op de vlakken die ik belangrijk vind matchen met mij.
+
+## Mijn gekozen jobstory
+
+De jobstory die ik uiteindelijk heb uitgekozen om aan te werken is jobstory 4. <br>
+Ik heb deze gekozen omdat ik hier wel potentie in zag. <br>
+Bovendien ik wilde graag weten hoe ik een site opzet waar je een account aan kan maken en hiermee in kan loggen.<br>
+Ik had dat nog nooit gedaan en wilde dat wel graag leren. Het leek mij een goed begin om te daar in te duiken als een <br>
+soort begin om te leren over het werken met een database.
 
 
