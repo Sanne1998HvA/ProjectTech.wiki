@@ -20,13 +20,21 @@ Op basis van deze jobstosies kan ik functies gaan kiezen om deze doelen waar te 
 > **zodat ik..** 
 <br>mij zelfverzekerd voel en weet wat ik aan het doen ben.
 
-### Jobstory 4
+### Jobstory 3
 > **Wanneer ik..**
-<br> een nieuwe workout routine heb en deze wil delen met andere sporters <br>
+<br> vragen heb omtrent voeding en lifestyle<br>
 > **wil ik..** 
-<br>deze makkelijk kunnen delen zodat anderen deze routine ook kunnen gebruiken <br>
+<br>kunnen lezen hoe anderen hiermee omgaan <br>
 > **zodat ik..** 
-<br>ik mensen kan helpen met een nieuwe routine en feedback kan ontvangen op mijn oefeningen.
+<br>gemakkelijk ik hier inspiratie uit kan halen voor mezelf.
+
+### Jobstory 3
+> **Wanneer ik..**
+<br>mij wil registreren of inloggen op het platform <br>
+> **wil ik..** 
+<br>dat dit een makkelijk en begrijpelijk proces is <br>
+> **zodat ik..** 
+<br>makkelijk een account kan maken en mij in kan loggen.
 
 Jobstory 5
 
