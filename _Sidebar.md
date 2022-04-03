@@ -12,7 +12,7 @@
 
 ### Configuration
 
-[Version control]()
+[Version control](https://github.com/Sanne1998HvA/ProjectTech/wiki/Version-control)
 <br>
 [Text Editor](https://github.com/Sanne1998HvA/ProjectTech/wiki/Text-editor)
 <br>
