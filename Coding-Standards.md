@@ -9,3 +9,8 @@ code leesbaarder word en een ander jou code ook kan begrijpen en er makkelijk in
 Als we naamgeving als voorbeeld nemen is het bijvoorbeeld belangrijk om de naamgeving <br>
 duidelijk en makkelijk te begrijpen houd. 
 
+Maar het aanhouden van deze standaarden zijn buiten voor anderen ook fijn voor jezelf.<br>
+Het bestand word groter en groter met de tijd en als je dan een foutje heb gemaakt en <br>
+je moet deze vinden in je bestand, maak je het jezelf stukken makkelijker om te vinden <br>
+als je consequent bent met het volgen van de Coding standards.
+
