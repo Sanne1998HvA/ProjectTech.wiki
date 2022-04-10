@@ -13,7 +13,7 @@ Deze versie bevat wel al JSLint-ES6. Dus dat is positief. <br>
 
 Het installeren van JSLint is eenvoudig.<br>
 `$ npm install --save jslint`<br>
-Ik heb gelezen over hoe het verdere configureren gewerkt maar <br>
+Ik heb gelezen over hoe het verdere configureren werkte maar <br>
 vond dat er een beetje ingewikkelder uitzien
 
 ### StyleLint
