@@ -4,8 +4,11 @@ Omdat wij met node.js werken is het niet meer mogelijk op GitHub Pages te gebrui
 eerst altijd deden. Hiervoor kregen we dus eerst de opdracht even onderzoek te doen naar welke <br>
 deployment diensten voor ons beschikbaar zijn. Dit omdat de deployment dienst Node.JS moet ondersteunen.
 
-Mijn gevonden opties waren 
-* Heroku
-* kubernetes
-* Netlify
+De opties die ik had gevonden ga ik hieronder kort doornemen en onderbouw de deploy dienst die ik heb gekozen.<br>
+
+### Heroku
+
+### kubernetes
+
+### Netlify
 
