@@ -1,9 +1,11 @@
-Voor project tech in week ( 7 mrt) hadden we het over hoe wij onze applicatie gaan moeten deployen.
-Hiervoor was eerst de opdracht even onderzoek te doen naar welke deployment diensten voor ons beschikbaar zijn.
-Omdat wij met node.js werken is het niet meer mogelijk op bijvoorbeeld GitHub Pages zoals we eerst altijd deden.
-Dit is i.v.m. dat GitHub Pages geen node ondersteund en eigenlijk alleen statische websites kan beheren.
+# Het deployen van mijn applicatie
+In de projectles in week ( 7 mrt) hadden we het over hoe wij onze applicatie moeten deployen.<br>
+Omdat wij met node.js werken is het niet meer mogelijk op GitHub Pages te gebruiken zoals we <br>
+eerst altijd deden. Hiervoor kregen we dus eerst de opdracht even onderzoek te doen naar welke <br>
+deployment diensten voor ons beschikbaar zijn. Dit omdat de deployment dienst Node.JS moet ondersteunen.
 
-Hier onder zal ik een paar voorbeelden geven van welke diensten voor deployment wij wel kunnen gebruiken
+Mijn gevonden opties waren 
+* Heroku
+* kubernetes
+* Netlify
 
-• Heroku
-• kubernetes
