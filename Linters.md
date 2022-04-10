@@ -1,11 +1,23 @@
 # Gedownloade linter
 Het downloaden van een Linter doe je om fouten in je code te voorkomen. <br>
-Een Linter kijkt mee en checkt je code op fouten.<br>
+Een Linter kijkt mee en checkt je code op fouten in je code.<br>
+Deze kan hij dan door middel van een warning in je code weergeven. <br>
+
+Er zijn heel veel verschillende soorten Linters, dus hier ga ik onderzoek 
+naar doen<br>welke er voor mijn case het beste en slimste is.
 ***
 
 ### JSLint
+De laatste versie van JSLint is geüpdatet op 27-01-2018. <br>
+Deze versie bevat wel al JSLint-ES6. Dus dat is positief. <br>
+
+Het installeren van JSLint is eenvoudig.<br>
+`$ npm install --save jslint`<br>
+Ik heb gelezen over hoe het verdere configureren gewerkt maar <br>
+vond dat er een beetje ingewikkelder uitzien
 
 ### StyleLint
+
 
 ## Mijn gekozen Linter
 ### ESLint
