@@ -23,7 +23,7 @@ functie om mee te chatten.
 
 Hieronder zie je mijn form.<br>
 <img width="643" alt="Schermafbeelding 2022-04-11 om 16 49 14" src="https://user-images.githubusercontent.com/55765650/162765849-4935e2fc-f67d-4582-b46d-b92ff9e3fcbd.png"><br>
-Mijn doel is:
+#### Mijn doel is:
 * dat op het moment dat er geen tekst in de input form staat hij een error geeft. 
 * dat op het moment dat er geen geldig emailadres in de input staat, dus geen "@" of ".nl/.com", hij een error geeft.
 * dat op het moment dat er minder dan 5 tekens in de message input staat hij een error geeft 
