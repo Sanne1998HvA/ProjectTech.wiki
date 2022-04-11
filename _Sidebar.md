@@ -34,7 +34,9 @@
 ### Client-side
 
 [Mijn functie]()
+<br>
 [JavaScript Concepts]()
+<br>
 [Research Progressive Enhancement](https://github.com/Sanne1998HvA/ProjectTech/wiki/Research-Progressive-Enhancement)
 
 
