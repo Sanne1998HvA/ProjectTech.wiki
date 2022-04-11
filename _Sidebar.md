@@ -29,7 +29,7 @@
 
 [Templating engine](https://github.com/Sanne1998HvA/ProjectTech/wiki/Templating-engine)
 <br>
-[Database Structure]()
+[Database Structure](https://github.com/Sanne1998HvA/ProjectTech/wiki/Database-Structure)
 
 ### Client-side
 
