@@ -33,9 +33,11 @@
 
 ### Client-side
 
+[Mijn functie]()
 [JavaScript Concepts]()
-<br>
-[Component]()
+[Research Progressive Enhancement](https://github.com/Sanne1998HvA/ProjectTech/wiki/Research-Progressive-Enhancement)
+
+
 
 ### Meta
 
@@ -44,32 +46,6 @@
 [Progress]()
 <br>
 [Resources]()
-
-______________________________
-
-### Project Tech
-
-[Week 1]()
-<br>
-[Week 2]()
-<br>
-[Linters & code editor personalisatie]()
-[Deployment diensten heroku](https://github.com/Sanne1998HvA/ProjectTech/wiki/Deployment)
-
-### Frontend Development
-
-[Week 1]()
-<br>
-[Week 2]()
-<br>
-[Research Progressive Enhancement](https://github.com/Sanne1998HvA/ProjectTech/wiki/Research-Progressive-Enhancement)
-<br>
 [MDN Events](https://github.com/Sanne1998HvA/ProjectTech/wiki/MDN-events)
-<br>
-[APIs]()
 
-### Backend Development
 
-[Week 1]()
-<br>
-[Week 2]()
