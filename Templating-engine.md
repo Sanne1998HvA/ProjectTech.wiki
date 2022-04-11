@@ -13,13 +13,13 @@ verder uit elkaar trekken om een duidelijke keuze te maken.
 ### EJS 
 EJS is een eenvoudige templating engine met een duidelijke herkenbare taal waarmee je makkelijk <br>
 pagina's op kan bouwen. Het installeren van de engine lijkt me simpel, maar toch gaat mijn keus <br>
-meer naar een andere engine.
+meer naar een andere engine.<br>
 [Bron 1 - EJS](https://ejs.co)
 
 ### PUG
 Toen ik ging zoeken over PUG vond ik de engine niet zo logisch als dat ik bij handelbars zag.<br>
 Hij is opzicht wel makkelijk te downloaden denk ik maar ik denk niet dat ik het lekkerst overweg <br>
-ga met deze engine op de langere termijn. 
+ga met deze engine op de langere termijn.<br> 
 [Bron 2 - PUG](https://pugjs.org/api/getting-started.html)
 
 ### Handlebars
