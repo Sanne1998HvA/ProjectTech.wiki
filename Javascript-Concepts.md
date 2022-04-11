@@ -21,7 +21,7 @@ Wat ze in het filmpje maken is een n registratie form. Ik ga hem niet op een zel
 maar in een form waarin je je email achterlaan en een bericht kan sturen naar een school in plaats van de<br>
 functie om mee te chatten. 
 
-Hieronder zie je mijn form in de applicatie.<br>
+> Hieronder zie je mijn form in de applicatie.<br>
 <img width="643" alt="Schermafbeelding 2022-04-11 om 16 49 14" src="https://user-images.githubusercontent.com/55765650/162765849-4935e2fc-f67d-4582-b46d-b92ff9e3fcbd.png"><br>
 ### Mijn doel is:
 * dat op het moment dat er geen tekst in de input form staat hij een error geeft. 
