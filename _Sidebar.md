@@ -42,8 +42,6 @@
 
 [Feedback]()
 <br>
-[Progress]()
-<br>
 [Resources]()
 [MDN Events](https://github.com/Sanne1998HvA/ProjectTech/wiki/MDN-events)
 
