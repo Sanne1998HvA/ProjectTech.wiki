@@ -35,7 +35,6 @@
 
 [JavaScript Concepts](https://github.com/Sanne1998HvA/ProjectTech/wiki/Javascript-Concepts)
 <br>
-[Research Progressive Enhancement](https://github.com/Sanne1998HvA/ProjectTech/wiki/Research-Progressive-Enhancement)
 
 
 
