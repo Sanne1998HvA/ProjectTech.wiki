@@ -33,8 +33,8 @@ De linter die ik uiteindelijk gedownload heb is ESLint. ESLint is een tool om pr
 en errors te highlighten op basis van standaard patronen binnen ECMAScript/JavaScript<br>
 Hierdoor kan je de fouten sneller vinden. Hij komt veel overeen met JSLint en JSHint,<br>
 op enkele dingen na.  Ik heb deze gekozen omdat deze makkelijk te downloaden en configureren<br>
-zou zijn en deze Linter werd ook in de les genoemd.<br> De linter is geliefd bij vele developers<br>
-omdat hij buiten de foutmelding ook een duidelijke toelichting geeft wat er mis gaat.<br>
+zou zijn en deze Linter werd ook in de les genoemd.<br> De linter is geliefd bij vele developers omdat hij buiten de foutmelding ook een duidelijke toelichting geeft wat er mis gaat.<br>
+Ik heb ervoor gekozen om hem uiteindelijk niet te gebruiken omdat ik mijn stijl wel op orde heb.<br>
 Dit is hoe je ESLint Download: <br>
 `npm install eslint --save-dev`
 
